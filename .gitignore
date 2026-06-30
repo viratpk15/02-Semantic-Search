@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# ChromaDB
+database/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Cache
+.pytest_cache/
